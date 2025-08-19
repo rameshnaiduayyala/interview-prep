@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "category": "Technical",
+    "question": "What is React?",
+    "answer": "React is a JavaScript library:\n- Component-based\n- Virtual DOM\n- Efficient UI updates"
+  },
+  {
+    "id": 2,
+    "category": "Technical",
+    "question": "Explain REST API?",
+    "answer": "- Uses HTTP\n- Stateless\n- CRUD operations via endpoints"
+  }
+]

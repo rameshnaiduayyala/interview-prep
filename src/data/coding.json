@@ -1,0 +1,8 @@
+[
+  {
+    "id": 1,
+    "category": "Coding",
+    "question": "Reverse a string in JavaScript?",
+    "answer": "Use built-in methods:\n- str.split('')\n- reverse()\n- join('')"
+  }
+]

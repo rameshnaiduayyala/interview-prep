@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "category": "HR",
+    "question": "Tell me about yourself",
+    "answer": "I’m a full stack developer with around 4 years of experience building scalable web apps using React, Node.js, Express, and PostgreSQL. I specialize in clean architecture, component-driven frontend design, and REST API development. Recently, I’ve also been exploring lightweight DevOps — like CI/CD, containerization, and monitoring. I enjoy solving real-world problems and delivering user-centric, performant applications."
+  },
+  {
+    "id": 2,
+    "category": "HR",
+    "question": "What is your expected salary?",
+    "answer": "Based on market trends and my experience level, I’m looking for ideally around [Y LPA]. I’m open to discussion."
+  },
+  {
+    "id": 3,
+    "category": "HR",
+    "question": "What’s your biggest strength?",
+    "answer": "I’d say my strength is my ability to solve problems independently and not get blocked. Whether it's debugging a deployment issue, optimizing a query, or improving UI responsiveness — I take ownership. I also write clean, modular code that’s easy to maintain and scale."
+  },
+  {
+    "id": 4,
+    "category": "HR",
+    "question": "What’s your biggest weakness?",
+    "answer": "Earlier I used to jump into coding too quickly without reviewing the overall architecture or asking enough product-level questions. I’ve worked on improving that by stepping back, understanding the business logic first, and designing solutions more intentionally."
+  },
+  {
+    "id": 5,
+    "category": "HR",
+    "question": "Why do you want to leave your current job?",
+    "answer": "I’m looking for a role that offers greater exposure to modern technologies and scalable application development, along with opportunities to work on challenging projects and grow professionally.ch stacks and product-first thinking really aligns with that."
+  },
+  {
+    "id": 6,
+    "category": "HR",
+    "question": "Where do you see yourself in 5 years?",
+    "answer": "In 5 years, I see myself as a senior full stack developer or tech lead, mentoring junior developers and driving architectural decisions. I’d like to be involved in more strategic product discussions and help shape the direction of the projects I work on."
+  },
+  {
+    "id": 7,
+    "category": "HR",
+    "question": "How do you handle stress and pressure?",
+    "answer": "I handle stress by staying organized and breaking down tasks into manageable chunks. I also prioritize communication with my team to ensure we’re aligned. Taking short breaks helps me recharge and maintain focus during high-pressure situations."
+  },
+  {
+    "id": 8,
+    "category": "HR",
+    "question": "Why should we hire you?",
+    "answer": "Because I bring hands-on experience in building and shipping real full stack features — not just on paper. I’ve handled full app life cycles — from writing optimized React components to securing Express APIs and deploying to production. I’m very comfortable in both frontend and backend, and I focus on performance, code quality, and user experience. I also ramp up quickly — so I’ll start contributing right away."
+  }
+]
