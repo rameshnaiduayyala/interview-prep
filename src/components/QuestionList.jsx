@@ -11,7 +11,6 @@ export default function QuestionList() {
 
   const categories = ["All", "HR", "Technical", "Coding", "Managerial"];
 
-  // merge all
   const allQuestions = [
     ...hrData,
     ...techData,
@@ -39,7 +38,8 @@ export default function QuestionList() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
             />
-          </div>
+             <button className="input-group-text btn btn-danger" onClick={() => setSearch("")}> clear </button>
+          </div>          
         </div>
         <div className="col-md-2 text-end">
           <button
@@ -61,6 +61,7 @@ export default function QuestionList() {
             <button
               className={`nav-link ${activeCategory === cat ? "active" : ""}`}
               onClick={() => setActiveCategory(cat)}
+              
             >
               {cat}
             </button>
@@ -71,7 +72,7 @@ export default function QuestionList() {
       {/* Cards */}
       <div className="row">
         {filtered.map((q) => (
-          <div key={q.category + q.id} className="col-md-4 col-sm-6 mb-3">
+          <div key={q.category + q.id} className="col-md-3 col-sm-6 mb-1">
             <div
               className="card shadow-sm text-center p-3 small-card"
               style={{ cursor: "pointer" }}

@@ -8,7 +8,313 @@
   {
     "id": 2,
     "category": "Technical",
-    "question": "Explain REST API?",
-    "answer": "- Uses HTTP\n- Stateless\n- CRUD operations via endpoints"
+    "question": "What is Difference Between real DOM and Virtual DOM?",
+    "answer": "-React uses the virtual DOM to improve performance.\n- The virtual DOM is a lightweight copy of the real DOM.\n- Changes are made to the virtual DOM first, then synced with the real DOM."
+  },
+  {
+    "id": 3,
+    "category": "Technical",
+    "question": "What is React Components?",
+    "answer": "React components are reusable UI blocks that can be defined as classes or functions. They encapsulate their own structure, style, and behavior, allowing for modular and maintainable code."
+  },
+  {
+    "id": 4,
+    "category": "Technical",
+    "question": "What is JSX?",
+    "answer": "JSX is a syntax extension for JavaScript that allows you to write HTML-like code within your JavaScript code, making it easier to create and maintain complex UIs."
+  },
+  {
+    "id": 5,
+    "category": "Technical",
+    "question": "What is the purpose of keys in React?",
+    "answer": "Keys help React identify which items have changed, are added, or are removed. They should be unique among siblings to ensure efficient updates."
+  },
+  {
+    "id": 6,
+    "category": "Technical",
+    "question": "What is the difference between state and props in React?",
+    "answer": "- State is managed within a component and can change over time.\n- Props are passed from parent to child components and are immutable within the child."
+  },
+  {
+    "id": 7,
+    "category": "Technical",
+    "question": "What is the purpose of useState in React?",
+    "answer": "useState is a Hook that allows you to add state to functional components. It returns an array with the current state and a function to update it."
+  },
+  {
+    "id": 8,
+    "category": "Technical",
+    "question": "What is the purpose of useEffect in React?",
+    "answer": "useEffect is a Hook that allows you to perform side effects in functional components, such as data fetching or subscriptions, after the component renders."
+  },
+  {
+    "id": 9,
+    "category": "Technical",
+    "question": "What is the purpose of useContext in React?",
+    "answer": "useContext is a Hook that allows you to access context values without needing to pass props down through every level of the component tree."
+  },
+  {
+    "id": 10,
+    "category": "Technical",
+    "question": "What is the purpose of useReducer in React?",
+    "answer": "useReducer is a Hook that allows you to manage complex state logic in functional components, similar to Redux but built into React."
+  },
+  {
+    "id": 11,
+    "category": "Technical",
+    "question": "What is the purpose of useRef in React?",
+    "answer": "useRef is a Hook that allows you to create mutable references that persist for the lifetime of the component, useful for accessing DOM elements or storing values without causing re-renders."
+  },
+  {
+    "id": 12,
+    "category": "Technical",
+    "question": "What is the purpose of useMemo in React?",
+    "answer": "useMemo is a Hook that memoizes expensive calculations, preventing unnecessary recalculations on every render."
+  },
+  {
+    "id": 13,
+    "category": "Technical",
+    "question": "What is the purpose of useCallback in React?",
+    "answer": "useCallback is a Hook that memoizes callback functions, preventing them from being recreated on every render unless their dependencies change."
+  },
+  {
+    "id": 14,
+    "category": "Technical",
+    "question": "What is the purpose of useLayoutEffect in React?",
+    "answer": "useLayoutEffect is similar to useEffect but runs synchronously after all DOM mutations, useful for reading layout and synchronously re-rendering."
+  },
+  {
+    "id": 15,
+    "category": "Technical",
+    "question": "What is the purpose of useImperativeHandle in React?",
+    "answer": "useImperativeHandle customizes the instance value that is exposed when using ref with functional components, allowing you to control what methods or properties are accessible."
+  },
+  {
+    "id": 16,
+    "category": "Technical",
+    "question": "What is the purpose of useDebugValue in React?",
+    "answer": "useDebugValue is a Hook that allows you to display a label for custom Hooks in React DevTools, helping with debugging."
+  },
+  {
+    "id": 17,
+    "category": "Technical",
+    "question": "What is the purpose of React Router?",
+    "answer": "React Router is a library for routing in React applications, allowing you to define routes and navigate between different components based on the URL."
+  },
+  {
+    "id": 18,
+    "category": "Technical",
+    "question": "What is the purpose of Redux?",
+    "answer": "Redux is a state management library for JavaScript applications, providing a predictable state container that helps manage application state in a centralized way."
+  },
+  {
+    "id": 19,
+    "category": "Technical",
+    "question": "What is the purpose of Thunk middleware in Redux?",
+    "answer": "Thunk middleware allows you to write action creators that return a function instead of an action, enabling asynchronous logic like API calls within Redux actions."
+  },
+  {
+    "id": 20,
+    "category": "Technical",
+    "question": "What is the purpose of Saga middleware in Redux?",
+    "answer": "- Saga middleware manages side effects in Redux applications.\n- It uses generator functions to handle asynchronous actions and complex control flows."
+  },
+  {
+    "id": 21,
+    "category": "Technical",
+    "question": "What is the purpose of Saga middleware in Redux?",
+    "answer": "- Saga middleware manages side effects in Redux applications.\n- It uses generator functions to handle asynchronous actions and complex control flows."
+  },
+  {
+    "id": 22,
+    "category": "Technical",
+    "question": "What is the purpose of React Context API?",
+    "answer": "The Context API allows you to share values between components without passing props explicitly through every level of the component tree, making it easier to manage global state."
+  },
+  {
+    "id": 23,
+    "category": "Technical",
+    "question": "What is the purpose of React.memo?",
+    "answer": "React.memo is a higher-order component that memoizes functional components, preventing unnecessary re-renders when props haven't changed."
+  },
+  {
+    "id": 24,
+    "category": "Technical",
+    "question": "What is the purpose of React.lazy and Suspense?",
+    "answer": "- React.lazy allows you to dynamically import components, enabling code splitting.\n- Suspense provides a way to handle loading states while waiting for lazy-loaded components."
+  },
+  {
+    "id": 25,
+    "category": "Technical",
+    "question": "What is the purpose of PropTypes in React?",
+    "answer": "PropTypes is a library for type-checking props in React components, helping to catch bugs by ensuring that components receive the correct types of props."
+  },
+  {
+    "id": 26,
+    "category": "Technical",
+    "question": "What is the purpose of React DevTools?",
+    "answer": "React DevTools is a browser extension that provides debugging capabilities for React applications, allowing you to inspect component hierarchies, state, and props."
+  },
+  {
+    "id": 27,
+    "category": "Technical",
+    "question": "What is the purpose of React Profiler?",
+    "answer": "React Profiler is a tool that helps you measure the performance of your React application, allowing you to identify slow components and optimize rendering."
+  },
+  {
+    "id": 28,
+    "category": "Technical",
+    "question": "What is the purpose of React Strict Mode?",
+    "answer": "React Strict Mode is a development mode feature that helps identify potential problems in an application by activating additional checks and warnings for its descendants."
+  },
+  {
+    "id": 29,
+    "category": "Technical",
+    "question": "What is the purpose of React Fragments?",
+    "answer": "React Fragments allow you to group multiple elements without adding extra nodes to the DOM, useful for returning multiple elements from a component."
+  },
+  {
+    "id": 30,
+    "category": "Technical",
+    "question": "What is the purpose of React Portals?",
+    "answer": "React Portals provide a way to render children into a DOM node that exists outside the parent component's hierarchy, useful for modals and tooltips."
+  },
+  {
+    "id": 31,
+    "category": "Technical",
+    "question": "What is the purpose of React Error Boundaries?",
+    "answer": "Error Boundaries are components that catch JavaScript errors in their child component tree, preventing the entire application from crashing and allowing for graceful error handling."
+  },
+  {
+    "id": 32,
+    "category": "Technical",
+    "question": "What is the purpose of React Hooks?",
+    "answer": "React Hooks are functions that let you use state and other React features in functional components, enabling a more functional programming style in React."
+  },
+  {
+    "id": 33,
+    "category": "Technical",
+    "question": "What is the purpose of React's useLayoutEffect Hook?",
+    "answer": "useLayoutEffect is a Hook that runs synchronously after all DOM mutations, allowing you to read layout and perform synchronous re-renders before the browser paints."
+  },
+  {
+    "id": 34,
+    "category": "Technical",
+    "question": "What is the purpose of React's useImperativeHandle Hook?",
+    "answer": "useImperativeHandle customizes the instance value that is exposed when using ref with functional components, allowing you to control what methods or properties are accessible."
+  },
+  {
+    "id": 35,
+    "category": "Technical",
+    "question": "What is the purpose of React's useDebugValue Hook?",
+    "answer": "useDebugValue is a Hook that allows you to display a label for custom Hooks in React DevTools, helping with debugging."
+  },
+  {
+    "id": 36,
+    "category": "Technical",
+    "question": "What is the purpose of React's useDeferredValue Hook?",
+    "answer": "useDeferredValue is a Hook that allows you to defer updates to a value, enabling smoother rendering by prioritizing more important updates."
+  },
+  {
+    "id": 37,
+    "category": "Technical",
+    "question": "What is the purpose of React's useTransition Hook?",
+    "answer": "useTransition is a Hook that allows you to mark state updates as transitions, enabling React to optimize rendering for smoother user experiences."
+  },
+  {
+    "id": 38,
+    "category": "Technical",
+    "question": "What is the purpose of React's useId Hook?",
+    "answer": "useId is a Hook that generates unique IDs for components, useful for accessibility and ensuring consistent IDs across server and client renders."
+  },
+  {
+    "id": 39,
+    "category": "Technical",
+    "question": "What is the purpose of React's useSyncExternalStore Hook?",
+    "answer": "useSyncExternalStore is a Hook that allows you to subscribe to external stores and ensure consistent rendering with the latest state."
+  },
+  {
+    "id": 40,
+    "category": "Technical",
+    "question": "What is the purpose of React's useInsertionEffect Hook?",
+    "answer": "useInsertionEffect is a Hook that allows you to perform side effects related to CSS-in-JS libraries, ensuring styles are applied before the browser paints."
+  },
+  {
+    "id": 41,
+    "category": "Technical",
+    "question": "What is the purpose of React's useSyncExternalStore Hook?",
+    "answer": "useSyncExternalStore is a Hook that allows you to subscribe to external stores and ensure consistent rendering with the latest state."
+  },
+  {
+    "id": 42,
+    "category": "Technical",
+    "question": "What is the purpose of React's useInsertionEffect Hook?",
+    "answer": "useInsertionEffect is a Hook that allows you to perform side effects related to CSS-in-JS libraries, ensuring styles are applied before the browser paints."
+  },
+  {
+    "id": 43,
+    "category": "Technical",
+    "question": "What is the purpose of React's useDeferredValue Hook?",
+    "answer": "useDeferredValue is a Hook that allows you to defer updates to a value, enabling smoother rendering by prioritizing more important updates."
+  },
+  {
+    "id": 44,
+    "category": "Technical",
+    "question": "What is the purpose of React's useTransition Hook?",
+    "answer": "useTransition is a Hook that allows you to mark state updates as transitions, enabling React to optimize rendering for smoother user experiences."
+  },
+  {
+    "id": 45,
+    "category": "Technical",
+    "question": "What is the purpose of React's useId Hook?",
+    "answer": "useId is a Hook that generates unique IDs for components, useful for accessibility and ensuring consistent IDs across server and client renders."
+  },
+  {
+    "id": 46,
+    "category": "Technical",
+    "question": "What is the purpose of React's useSyncExternalStore Hook?",
+    "answer": "useSyncExternalStore is a Hook that allows you to subscribe to external stores and ensure consistent rendering with the latest state."
+  },
+  {
+    "id": 47,
+    "category": "Technical",
+    "question": "What is the purpose of React's useInsertionEffect Hook?",
+    "answer": "useInsertionEffect is a Hook that allows you to perform side effects related to CSS-in-JS libraries, ensuring styles are applied before the browser paints."
+  },
+  {
+    "id": 48,
+    "category": "Technical",
+    "question": "What is the purpose of React's useDeferredValue Hook?",
+    "answer": "useDeferredValue is a Hook that allows you to defer updates to a value, enabling smoother rendering by prioritizing more important updates."
+  },
+  {
+    "id": 49,
+    "category": "Technical",
+    "question": "What is the purpose of React's useTransition Hook?",
+    "answer": "useTransition is a Hook that allows you to mark state updates as transitions, enabling React to optimize rendering for smoother user experiences."
+  },
+  {
+    "id": 50,
+    "category": "Technical",
+    "question": "What is the purpose of React's useId Hook?",
+    "answer": "useId is a Hook that generates unique IDs for components, useful for accessibility and ensuring consistent IDs across server and client renders."
+  },
+  {
+    "id": 51,
+    "category": "Technical",
+    "question": "What is the purpose of React's useSyncExternalStore Hook?",
+    "answer": "useSyncExternalStore is a Hook that allows you to subscribe to external stores and ensure consistent rendering with the latest state."
+  },
+  {
+    "id": 52,
+    "category": "Technical",
+    "question": "What is the purpose of React's useInsertionEffect Hook?",
+    "answer": "useInsertionEffect is a Hook that allows you to perform side effects related to CSS-in-JS libraries, ensuring styles are applied before the browser paints."
+  },
+  {
+    "id": 53,
+    "category": "Technical",
+    "question": "improve performance in React?",
+    "answer": " - Use React.memo to memoize components.\n- Use useCallback to memoize functions.\n- Use useMemo to memoize expensive calculations.\n- Optimize rendering with shouldComponentUpdate or React.PureComponent.\n- Use code splitting with React.lazy and Suspense. \n 2-Code Splitting & Lazy Loading"
   }
 ]
